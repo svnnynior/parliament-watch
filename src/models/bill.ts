@@ -82,9 +82,7 @@ export const transformBill = (
 		const expectedId = corpus.join('-');
 		return politicians.find((politician) => expectedId.includes(politician.id)) || corpus.join(' ');
 	}),
-	proposedByAssembly: proposedByAssemblyId
-		? safeFind(assemblies, (assembly) => assembly.id === proposedByAssemblyId)
-		: null,
+	proposedByAssembly: null,
 	proposedByPeople: proposedLedByPeople
 		? ({
 				ledBy: proposedLedByPeople,
